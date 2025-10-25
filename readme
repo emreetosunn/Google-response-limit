@@ -1,0 +1,64 @@
+🧩 Google Forms Yanıt Limiti Scripti
+
+Bu proje, bir Google Form’a gelen yanıt sayısını takip eder ve belirlenen limite ulaşıldığında formu otomatik olarak kapatır.
+Ayrıca form kapanınca belirtilen e-posta adresine bildirim gönderir.
+
+🚀 Özellikler
+
+🔢 Belirli sayıda yanıta ulaşıldığında formu otomatik kapatır
+
+📩 Form kapandığında yöneticisine e-posta gönderir
+
+🔒 Eşzamanlı erişim (aynı anda birden fazla yanıt) durumlarını güvenli şekilde yönetir
+
+🧠 Günlük kayıtlarını (Logger.log) tutar
+
+🧠 Kullanım Adımları
+1️⃣ Formu ve Script Editor’ü Aç
+
+Google Form’unu aç
+
+Sağ üstteki ⋮ (üç nokta) simgesine tıkla
+
+Komut dosyası düzenleyici (Script editor) seçeneğini seç
+
+2️⃣ Kodu Yapıştır
+
+3️⃣ Tetikleyici (Trigger) Ekle
+
+Bu fonksiyonun her form gönderiminde çalışması için tetikleyici ekle:
+
+Script Editor’da saat simgesine (Triggers) tıkla
+
+Sağ alttan “Tetikleyici ekleyin” (Add Trigger) butonuna bas
+
+Ayarları şu şekilde yap:
+
+Ayar	Değer
+Çalıştırılacak fonksiyon	onFormSubmit
+Olay kaynağı	Form
+Olay türü	On form submit
+
+Kaydet → Google izin ekranı çıkacak
+
+“Gelişmiş” → “Proje Adına Git (güvenli değil)” → “İzin ver” adımlarını uygula
+
+4️⃣ Test Et
+
+Formu aç ve birkaç deneme yanıtı gönder
+
+yanıt geldiğinde form otomatik kapanacak
+
+Kapanma anında belirtilen adrese e-posta bildirimi gelecek
+
+View > Logs menüsünden günlük kayıtlarını görebilirsin
+
+🧑‍💻 Geliştirici
+
+Emre Tosun
+📧 etosun028@gmail.com
+
+🧩 Lisans
+
+Bu proje açık kaynaklıdır ve kişisel kullanım için serbesttir.
+Kopyalayabilir, düzenleyebilir ve kendi formlarınızda kullanabilirsiniz.
